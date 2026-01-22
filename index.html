@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HamzaNet | Starlink Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="stars-container"></div>
+
+    <div class="marquee-wrapper">
+        <marquee behavior="scroll" direction="right">استخدم الشبكة في ما يرضي الله ✨ مرحبا بكم في شبكة الحمزاوي نت  ✨ أفضل خدمة انترنت عبر الأقمار الصناعية Starlink</marquee>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-satellite-dish"></i>
+                <span class="brand">Alhamzawi<span>Net</span></span>
+            </div>
+            <div class="header-right">
+                <div id="date-time" class="date-time">
+                    <span id="current-date"></span>
+                    <span id="current-time"></span>
+                </div>
+                <div class="status">
+                    <span class="pulse"></span>
+                    <span>الحالة: متصل</span>
+                </div>
+            </div>
+        </header>
+
+        <nav class="tab-nav">
+            <button class="tab-btn active" data-tab="login"><i class="fas fa-sign-in-alt"></i> الدخول</button>
+            <button class="tab-btn" data-tab="plans"><i class="fas fa-ticket-alt"></i> الباقات</button>
+            <button class="tab-btn" data-tab="outlets"><i class="fas fa-store"></i> نقاط البيع</button>
+            <button class="tab-btn" data-tab="quran"><i class="fas fa-book-open"></i> القرآن</button>
+            <button class="tab-btn" data-tab="azkar"><i class="fas fa-prayer-beads"></i> الأذكار</button>
+        </nav>
+
+        <section id="login" class="tab-content active">
+            <div class="login-card">
+                <div class="card-header">
+                    <h2>تسجيل الدخول للشبكة</h2>
+                    <p>أدخل رمز الكرت للاستمتاع بانترنت فائق السرعة</p>
+                </div>
+                
+                <form action="#" class="login-form">
+                    <div class="input-group">
+                        <i class="fas fa-ticket-alt"></i>
+                        <input type="text" placeholder="أدخل رمز الكرت (PIN)" required>
+                    </div>
+
+                    <div class="speed-selector">
+                        <label><i class="fas fa-tachometer-alt"></i> تحديد السرعة:</label>
+                        <select id="speed-limit">
+                            <option value="auto">تلقائي (الأفضل)</option>
+                            <option value="4mb">4 Mbps (توفير)</option>
+                            <option value="8mb">8 Mbps (HD)</option>
+                            <option value="max">أقصى سرعة (Turbo)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-login">
+                        <span>اتصال الآن</span>
+                        <i class="fas fa-bolt"></i>
+                    </button>
+                </form>
+
+                <div class="divider"><span>أو</span></div>
+
+                <div class="quick-info">
+                    <div class="info-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>اتصال آمن</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-rocket"></i>
+                        <span>Starlink v4</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="plans" class="tab-content">
+            <div class="pricing-plans">
+                <h3>باقات الانترنت المتوفرة</h3>
+                <div class="plans-grid">
+                    <div class="plan">
+                        <div class="plan-price">200<span>ر.ي</span></div>
+                        <h4>30 دقيقة</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهاز واحد</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">300<span>ر.ي</span></div>
+                        <h4>ساعة واحدة</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهاز واحد</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">500<span>ر.ي</span></div>
+                        <h4>ساعتان</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهاز واحد</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">1000<span>ر.ي</span></div>
+                        <h4>5 ساعات</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهاز واحد</li>
+                        </ul>
+                    </div>
+                    <div class="plan featured">
+                        <div class="badge">الأكثر طلباً</div>
+                        <div class="plan-price">3000<span>ر.ي</span></div>
+                        <h4>يوم كامل</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهازين</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">5000<span>ر.ي</span></div>
+                        <h4>3 أيام</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> سرعة فائقة</li>
+                            <li><i class="fas fa-check"></i> جهازين</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">10000<span>ر.ي</span></div>
+                        <h4>شهر كامل (مفتوح)</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> استخدام غير محدود</li>
+                            <li><i class="fas fa-check"></i> جهاز واحد فقط</li>
+                            <li><i class="fas fa-check"></i> صلاحية 30 يوم</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">15000<span>ر.ي</span></div>
+                        <h4>شهر كامل (مفتوح)</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> استخدام غير محدود</li>
+                            <li><i class="fas fa-check"></i> جهازين</li>
+                            <li><i class="fas fa-check"></i> صلاحية 30 يوم</li>
+                        </ul>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-price">20000<span>ر.ي</span></div>
+                        <h4>شهر كامل (مفتوح)</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> استخدام غير محدود</li>
+                            <li><i class="fas fa-check"></i> 5 أجهزة</li>
+                            <li><i class="fas fa-check"></i> صلاحية 30 يوم</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn-secondary mt-2" onclick="switchTab('login')">العودة لتسجيل الدخول</button>
+            </div>
+        </section>
+
+        <section id="outlets" class="tab-content">
+            <div class="outlets-card">
+                <h3>أماكن بيع الكروت</h3>
+                <div class="outlets-list">
+                    <div class="outlet-item">
+                        <div class="outlet-info">
+                            <strong>بقالة الأمانة</strong>
+                            <span>الشارع العام - بجانب الجامع الكبير</span>
+                        </div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="outlet-item">
+                        <div class="outlet-info">
+                            <strong>مركز حمزة للاتصالات</strong>
+                            <span>حي الروضة - عمارة البركة</span>
+                        </div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="outlet-item">
+                        <div class="outlet-info">
+                            <strong>سوبر ماركت النور</strong>
+                            <span>جولة المصباحي - أمام الحديقة</span>
+                        </div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                     <div class="outlet-item">
+                        <div class="outlet-info">
+                            <strong> ماركت علوش</strong>
+                            <span>مااااااااااارب</span>
+                        </div>
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                </div>
+                <button class="btn-secondary mt-2" onclick="switchTab('login')">العودة لتسجيل الدخول</button>
+            </div>
+        </section>
+
+        <section id="quran" class="tab-content">
+            <div class="quran-card">
+                <h3>القرآن الكريم</h3>
+                <p>تصفح واستمع إلى المصحف الإلكتروني</p>
+                <div class="quran-player">
+                    <iframe src="https://quran.com" style="width: 100%; height: 500px; border: none; border-radius: 12px; background: white;" title="Quran Reader"></iframe>
+                </div>
+                <button class="btn-secondary mt-2" onclick="switchTab('login')">العودة لتسجيل الدخول</button>
+            </div>
+        </section>
+
+        <section id="azkar" class="tab-content">
+            <div class="azkar-card">
+                <div class="azkar-header">
+                    <button class="azkar-toggle active" onclick="showAzkar('morning')">أذكار الصباح</button>
+                    <button class="azkar-toggle" onclick="showAzkar('evening')">أذكار المساء</button>
+                </div>
+                
+                <div id="morning-azkar" class="azkar-list active">
+                    <div class="zekr-item">
+                        <p>"أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لا إِلَهَ إِلا اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّه عَلَيْهِ وَسَلَّمَ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                </div>
+
+                <div id="evening-azkar" class="azkar-list">
+                    <div class="zekr-item">
+                        <p>"أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لا إِلَهَ إِلا اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ"</p>
+                        <span class="count">العدد: 3</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ"</p>
+                        <span class="count">العدد: 1</span>
+                    </div>
+                    <div class="zekr-item">
+                        <p>"بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ"</p>
+                        <span class="count">العدد: 3</span>
+                    </div>
+                </div>
+
+                <button class="btn-secondary mt-2" onclick="switchTab('login')">العودة لتسجيل الدخول</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>جميع الحقوق محفوظة &copy; 2024 HamzaNet - مدعوم بتقنية Starlink</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fas fa-phone"></i></a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Stars generator
+        const starsContainer = document.querySelector('.stars-container');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = `${Math.random() * 100}%`;
+            star.style.top = `${Math.random() * 100}%`;
+            star.style.animationDelay = `${Math.random() * 5}s`;
+            starsContainer.appendChild(star);
+        }
+
+        // Tab Switching
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        function switchTab(tabId) {
+            tabBtns.forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.tab === tabId);
+            });
+            tabContents.forEach(content => {
+                content.classList.toggle('active', content.id === tabId);
+            });
+        }
+
+        function showAzkar(type) {
+            const morningList = document.getElementById('morning-azkar');
+            const eveningList = document.getElementById('evening-azkar');
+            const toggles = document.querySelectorAll('.azkar-toggle');
+
+            if (type === 'morning') {
+                morningList.classList.add('active');
+                eveningList.classList.remove('active');
+                toggles[0].classList.add('active');
+                toggles[1].classList.remove('active');
+            } else {
+                morningList.classList.remove('active');
+                eveningList.classList.add('active');
+                toggles[0].classList.remove('active');
+                toggles[1].classList.add('active');
+            }
+        }
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        // Clock & Date
+        function updateClock() {
+            const now = new Date();
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('current-date').textContent = now.toLocaleDateString('ar-YE', options);
+            document.getElementById('current-time').textContent = now.toLocaleTimeString('ar-YE');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
